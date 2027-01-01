@@ -1,0 +1,7 @@
+*.jar
+*.part
+*.log
+__pycache__/
+
+dist/
+.openai/

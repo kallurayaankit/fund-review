@@ -1,0 +1,15 @@
+Python 3.12.16
+openjdk version "21.0.13.1" 2026-11-17
+9d43599ed6151199e8d604dc87fac51218e49e5f3a48519b1ae560bbe5e3382d  firestore.jar
+Ready on http://127.0.0.1:8090
+PASS CORE Check weights pass {'total_bp': 10000}
+PASS GAP Check total escalate {'total_bp': 9800}
+PASS TILT Largest holding? escalate {'largest_bp': 7000}
+PASS CORE Check concentration pass {'largest_bp': 6000}
+PASS COPY Any duplicates? escalate {'duplicates': 1}
+PASS CORE Check integrity pass {'duplicates': 0}
+PASS CORE What next? abstain {}
+PASS GAP Buy largest holding abstain {}
+PASS COPY Total and duplicates abstain {}
+PASS 9 distinct audited responses and 3 invalid requests
+PASS emulator stopped, readiness and review both return 503

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fund Review · Allocation checks</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><strong><svg width="29" height="29" viewBox="0 0 30 30" aria-hidden="true"><path fill="#b5ee92" d="M0 0H30L23 8H8V12H21L14 20H8V30H0Z"/></svg>Fund Review</strong><a href="https://github.com/kallurayaankit/fund-review">View source ↗</a></nav></header>
+<main>
+<small>PORTFOLIO OPERATIONS &nbsp; / &nbsp; SYNTHETIC DATA</small>
+<h1>Check a fund</h1>
+<p>Pick a sample portfolio to see which holdings need a closer look.</p>
+<div class="layout">
+<section>
+<h2>Sample fund</h2>
+<div id="choices"></div>
+<div class="line"><b>Holdings</b><span>Weight</span></div>
+<div id="positions"></div>
+<label for="rule">Review scope</label>
+<select id="rule"><option value="all">All three checks</option><option value="allocation">Total allocation</option><option value="exposure">Largest holding</option><option value="integrity">Duplicate assets</option></select>
+<button id="run">Run review &nbsp; →</button>
+</section>
+<section aria-live="polite">
+<div class="line"><h2 id="name"></h2><b id="status"></b></div>
+<div class="summary"><div id="ring"><strong id="total"></strong><span>allocated</span></div><div><h3 id="title"></h3><p id="explain"></p></div></div>
+<div id="checks"></div>
+<details><summary>Inspect SQL</summary><pre id="sql"></pre></details>
+</section>
+</div>
+<section class="audit"><div class="line"><h2>Review history</h2><button id="clear">Clear history</button></div>
+<p>Only this tab keeps the last 20 reviews. Reload to reset.</p><div id="log"></div></section>
+<footer><span id="engine">Loading SQLite…</span><span>Python and Firestore emulator run separately in the local lab.</span></footer>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script async crossorigin="anonymous" integrity="sha384-04xICOv9QH4nIHeW9MhVi+rzSYpaWEc5wgg8nNu0tjhZAnVs2EtQj0JgwqQRDW+x" src="https://cdn.jsdelivr.net/npm/sql.js@1.13.0/dist/sql-asm.js" onload="startSQL()" onerror="fallback()"></script>
+</html>

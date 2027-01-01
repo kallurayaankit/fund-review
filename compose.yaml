@@ -1,0 +1,20 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8090:8090"
+    read_only: true
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8090/ready', timeout=5)"]
+      interval: 5s
+      timeout: 7s
+      retries: 15
+  emulator:
+    image: eclipse-temurin:21-jre
+    network_mode: service:api
+    depends_on:
+      api:
+        condition: service_started
+    volumes:
+      - ./firestore.jar:/opt/firestore.jar:ro
+    command: ["java", "-jar", "/opt/firestore.jar", "--host", "127.0.0.1", "--port", "8787", "--project_id", "demo-fund-review"]

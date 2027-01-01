@@ -1,4 +1,4 @@
-"""Export the same SQLite checks and a verified static fallback to GitHub Pages."""
+"""Export the same SQLite checks and a verified static fallback to Vercel."""
 import json
 import sqlite3
 from pathlib import Path

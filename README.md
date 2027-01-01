@@ -1,12 +1,12 @@
 # Fund Review | A local operations lab
 
-[Open the live browser demo](https://kallurayaankit.github.io/fund-review/)
+[Open the live browser demo](https://fund-review-seven.vercel.app/)
 
 Choose CORE and run a review, then compare GAP. CORE passes all three checks. GAP is missing 200 basis points. Try TILT for concentration and COPY for duplicate rows.
 
 ## Browser demo
 
-GitHub Pages serves static files from docs. The demo uses an integrity-pinned build of [sql.js](https://github.com/sql-js/sql.js) from jsDelivr to execute the same SQL in memory. If the library is unavailable, the footer identifies precomputed SQLite results. Run `python3 build.py` after editing either SQL file and commit docs/data.js. Open docs/index.html to preview. Run review records the current selection and metrics in memory for this page only. There are no server writes.
+Vercel serves static files from docs. The demo uses an integrity-pinned build of [sql.js](https://github.com/sql-js/sql.js) from jsDelivr to execute the same SQL in memory. If the library is unavailable, the footer identifies precomputed SQLite results. Run `python3 build.py` after editing either SQL file and commit docs/data.js. Open docs/index.html to preview. Run review records the current selection and metrics in memory for this page only. There are no server writes.
 
 ## Local Python lab
 
